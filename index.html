@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="sidebar">
+        <div class="nav">
+          <div class="nav-option">
+            <i class="fas fa-home"></i>
+            <a href="#">Home</a>
+          </div>
+          <div class="nav-option">
+            <i class="fas fa-search"></i>
+            <a href="#">Search</a>
+          </div>
+        </div>
+
+        <div class="library">
+          <div class="options">
+            <div class="lib-option">
+              <i class="fa-solid fa-book"></i>
+              <a href="#">Your Library</a>
+            </div>
+            <div class="icons">
+              <i class="fas fa-plus"></i>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+
+          <div class="box">
+            <p class="box-p1">Create your first playlist</p>
+            <p class="box-p2">It's easy, we'll help you</p>
+            <button class="badge">Create playlist</button>
+          </div>
+
+          <div class="box">
+            <p class="box-p1">Let's find some podcasts</p>
+            <p class="box-p2">We'll keep you updated</p>
+            <button class="badge">Browse podcasts</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-content">
+        <div class="sticky-nav">
+          <div class="sticky-nav-icons">
+            <i class="fa-solid fa-chevron-left"></i>
+            <i class="fa-solid fa-chevron-right hide"></i>
+          </div>
+          <div class="sticky-nav-options">
+            <button class="badge hide">Explore Premium</button>
+            <button class="badge dark-badge nav-item">
+              <i class="fa-solid fa-circle-down"></i> Install App
+            </button>
+            <div class="profile-icon">
+              <i class="fa-regular fa-user"></i>
+            </div>
+          </div>
+        </div>
+
+        <h2>Recently Played</h2>
+        <div class="cards-container">
+          <div class="card" data-index="0">
+            <img
+              src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">Your daily update of most played tracks ...</p>
+          </div>
+        </div>
+
+        <h2>Trending now near you</h2>
+        <div class="cards-container">
+          <div class="card" data-index="1">
+            <img
+              src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Trending Beats</p>
+            <p class="card-info">Catch up with the latest trending hits.</p>
+          </div>
+
+          <div class="card" data-index="2">
+            <img
+              src="https://images.unsplash.com/photo-1493225457124-a1a2a5956093?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Chill Vibes</p>
+            <p class="card-info">Relaxing tracks for your evening mood.</p>
+          </div>
+
+          <div class="card" data-index="3">
+            <img
+              src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Lofi Focus</p>
+            <p class="card-info">Beats to study and relax to.</p>
+          </div>
+
+          <div class="card" data-index="4">
+            <img
+              src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Party Hits</p>
+            <p class="card-info">Get the party started with these tracks.</p>
+          </div>
+        </div>
+
+        <h2>Featured Charts</h2>
+        <div class="cards-container">
+          <div class="card" data-index="5">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Top Songs Global</p>
+            <p class="card-info">
+              The most played songs around the world right now.
+            </p>
+          </div>
+
+          <div class="card" data-index="6">
+            <img
+              src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Top Songs India</p>
+            <p class="card-info">India's biggest hits updated daily.</p>
+          </div>
+
+         <div class="card" data-index="7">
+            <img
+              src="https://images.unsplash.com/photo-1516280440502-85f541a5c1dc?w=300"
+              alt="Cover"
+              class="card-img" />
+            <p class="card-title">Viral 50</p>
+            <p class="card-info">Trending tracks taking over social media.</p>
+          </div>
+        </div>
+        <div class="footer">
+          <div class="line"></div>
+          <div class="footer-content">
+            <div class="footer-column">
+              <h4>Company</h4>
+              <a href="#">About</a>
+              <a href="#">Jobs</a>
+              <a href="#">For the Record</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Communities</h4>
+              <a href="#">Artists</a>
+              <a href="#">Developers</a>
+              <a href="#">Advertising</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Useful Links</h4>
+              <a href="#">Support</a>
+              <a href="#">Free Mobile App</a>
+              <a href="#">Premium Plans</a>
+            </div>
+
+            <div class="footer-social">
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-twitter"></i>
+              <i class="fab fa-facebook-f"></i>
+            </div>
+          </div>
+          <p class="copyright">© 2026 Spotify Clone | Made by Kirtesh Jadhav</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="music-Player">
+      <audio id="audio-player"></audio>
+      <div class="player-left">
+        <img
+          src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=100"
+          alt="Song"
+          class="song-img" />
+        <div class="song-details">
+          <p class="song-name">Music Track</p>
+          <p class="artist-name">Free Music</p>
+        </div>
+        <i class="fa-regular fa-heart"></i>
+      </div>
+
+      <div class="player-center">
+        <div class="player-controls">
+          <i class="fa-solid fa-shuffle"></i>
+          <i class="fa-solid fa-backward-step prev-btn"></i>
+
+          <i class="fa-solid fa-backward-step prev-btn"></i>
+
+          <i class="fa-solid fa-circle-play play-btn"></i>
+
+          <i class="fa-solid fa-forward-step next-btn"></i>
+        </div>
+
+        <div class="playback-bar">
+          <span class="current-time">0:00</span>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+            class="progress-bar" />
+          <span class="total-time">3:45</span>
+        </div>
+      </div>
+
+      <div class="player-right">
+        <i class="fa-solid fa-list"></i>
+        <i class="fa-solid fa-computer"></i>
+        <i class="fa-solid fa-volume-high"></i>
+        <input type="range" min="0" max="100" value="70" class="volume-bar" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
